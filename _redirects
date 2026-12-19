@@ -1,0 +1,3 @@
+# Redirect Netlify subdomain to primary custom domain
+https://burhantutors.netlify.app/*  https://burhantutors.com/:splat  301!
+http://burhantutors.netlify.app/*   https://burhantutors.com/:splat  301!
