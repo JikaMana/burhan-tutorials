@@ -1,0 +1,12 @@
+{
+  "name": "burhan-tutors-landing-page",
+  "private": true,
+  "scripts": {
+    "build": "npm run build:css",
+    "build:css": "tailwindcss -i ./CSS/tailwind.input.css -o ./CSS/tailwind.css --minify",
+    "watch:css": "tailwindcss -i ./CSS/tailwind.input.css -o ./CSS/tailwind.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}
